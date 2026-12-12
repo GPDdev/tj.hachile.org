@@ -1,0 +1,52 @@
+{
+ "strings": {
+  "你的证明码": "Il tuo codice",
+  "使用条款与隐私说明": "Condizioni e privacy",
+  "同济账号证明": "Verifica account Tongji",
+  "含机器翻译": "Traduzione automatica parziale",
+  "在学校官网完成登录后，获得一个匿名证明码。有效期 10 分钟，验证一次即失效。": "Accedi al sito universitario per ottenere un codice anonimo valido per 10 minuti o una verifica.",
+  "复制证明码": "Copia il codice",
+  "密码仅在学校官网输入。本站不保存姓名、学号或学校令牌，证明码以哈希保存。证明码可被转交，不保证出示者是账号本人，也不代表在读学籍。": "Inserisci la password solo sul sito universitario. Il codice attesta una singola autorizzazione, senza provare identità o iscrizione. Il server salva un hash. Il codice scade dopo 10 minuti o una verifica.",
+  "我同意通过学校认证生成匿名证明码。": "Acconsento alla generazione di un codice anonimo tramite autenticazione universitaria.",
+  "暂未开放 · 等待同济开放平台批准接入": "Non disponibile in attesa di approvazione da Tongji",
+  "查看原文": "Mostra originale",
+  "生成证明码": "Genera codice",
+  "生成证明码，或验证你收到的证明码。": "Genera un codice o verifica quello ricevuto.",
+  "登录同济并生成": "Accedi a Tongji e genera",
+  "联系维护者": "Contatta il gestore",
+  "证明码": "Codice di verifica",
+  "语言": "Lingua",
+  "请启用 JavaScript 以使用证明码功能。": "Per favore, abilitare JavaScript per usare la funzione del codice certificato.",
+  "输入对方提供的证明码，确认是否对应一次有效的同济账号认证。": "Inserisci il codice per verificare l’autenticazione dell’account Tongji.",
+  "返回本站": "Torna al sito",
+  "通过同济统一身份认证生成匿名证明码，或验证收到的证明码。": "Il codice di identità è creato dall'identificazione unificata Toongji, o il numero ricevuto è verificato.",
+  "验证证明码": "Verifica codice"
+ },
+ "dynamic": {
+  "你取消了学校授权，可以稍后重试。": "Puoi riprovare più tardi.",
+  "已复制证明码。": "Ho copiato il codice del certificato.",
+  "已核验：此证明码对应一次同济账号认证（": "Verificato: Questo codice di certificazione corrisponde a un'autenticazione dell'account Toongji (nel caso di un computer)",
+  "无法自动复制，请选中证明码手动复制。": "Non poteva chiudere la cartella temporanea: %",
+  "有效至": "Efficace fino a quando",
+  "未收到有效的认证结果，请重新开始。": "Nessun risultato di autenticazione valido sono stati ricevuti, si prega di riavviare.",
+  "核验服务暂时不可用。若请求已抵达服务端，该码可能已被消耗。": "I servizi di verifica sono temporaneamente non disponibili. Se la richiesta raggiunge la fine del servizio, il codice potrebbe essere stato consumato.",
+  "核验过于频繁，请稍后重试。": "Il controllo è troppo frequente, quindi si prega di riprovare più tardi.",
+  "正在核验…": "Verificare",
+  "网络请求未完成；若服务端已核验，该码可能已经失效，请让对方重新生成。": "Richiesta di rete non completata; se il servizio è stato verificato, il codice può essere disabilitato e l'altra parte dovrebbe essere rigenerata.",
+  "认证会话已过期或不匹配，请重新开始。": "Non poteva chiudere la cartella temporanea: %",
+  "认证服务暂时不可用 · 请稍后再试": "Il servizio di autenticazione non è disponibile per il momento. Per favore riprovate più tardi.",
+  "认证服务暂时不可用。": "I servizi di certificazione sono temporaneamente non disponibili.",
+  "认证未完成，请重试或联系站点维护者。": "Non poteva chiudere la cartella temporanea: %",
+  "证明码不存在、已过期或已被核验。": "Il codice del certificato non esiste, scaduto o verificato.",
+  "证明码已过期，请重新认证。": "Il codice del certificato è scaduto. Si prega di redigerire.",
+  "账号认证尚未开放。": "La certificazione del numero di conto non è ancora aperta.",
+  "配置的接口地址不正确。": "L'indirizzo di interfaccia configurato è errato.",
+  "）。该码现已失效。": "Non ne sono sicuro. Il codice è ora fuori uso.",
+  "，或首次核验后失效。": "o scadere dopo la prima verifica."
+ },
+ "notice": [
+  "Questo sito indipendente non rappresenta l’Università Tongji. Sono vietate impersonificazione, molestie e violazioni dei diritti altrui.",
+  "Inserisci la password solo sul sito universitario. Il codice attesta una singola autorizzazione, senza provare identità o iscrizione. Il server salva un hash. Il codice scade dopo 10 minuti o una verifica.",
+  "Il fornitore di hosting può trattare IP, orario e percorso richiesto. I servizi esterni applicano le proprie regole. Per rettifica, ritiro, accesso o cancellazione, invia in privato URL e richiesta, senza password o chiavi. I diritti di legge restano invariati."
+ ]
+}

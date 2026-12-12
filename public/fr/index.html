@@ -1,0 +1,61 @@
+<!doctype html>
+<html data-edition="fr" lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Le code d'identité est créé par l'identification unifiée de Toongji, ou le numéro reçu est vérifié.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://site.hachile.org/guide/embed-v1.js; style-src 'self'; img-src 'self'; connect-src 'self' https://tj-api.hachile.org; base-uri 'none'; form-action 'none'; frame-src https://site.hachile.org/guide/; object-src 'none'">
+  <title>Vérification du compte Tongji</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/config.js" defer></script>
+  <script src="/app.js" defer></script>
+<!--languages:start--><link rel="alternate" hreflang="zh-Hans" href="https://tj.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://tj.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://tj.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://tj.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://tj.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://tj.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://tj.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://tj.hachile.org/it/"><script defer src="/languages/fr.js"></script><link rel="stylesheet" href="/languages/campus.css"><script defer src="/languages/campus.js"></script><!--languages:end--></head>
+<body><!--languages:start--><div class="campus-language-bar" translate="no"><small>Traduction automatique partielle <a id="source-edition" href="/">Voir l’original</a></small><a href="/fr/terms.html">Conditions et confidentialité</a><select id="campus-language" aria-label="Langue"><option value="zh" lang="zh-Hans">简体中文</option><option value="fz" lang="zh-Hant">繁體中文</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr" selected>Français</option><option value="it" lang="it">Italiano</option></select></div><!--languages:end-->
+  <main>
+    <header>
+      <p class="eyebrow">tj.hachile.org</p>
+      <h1>Vérification du compte Tongji</h1>
+      <p>Créez un code ou vérifiez le code reçu.</p>
+    </header>
+    <p id="auth-status" class="status" role="status">Indisponible en attente de l’accord de Tongji</p>
+    <div class="forms">
+      <section aria-labelledby="generate-title">
+        <h2 id="generate-title">Générer un code</h2>
+        <p>Connectez-vous sur le site de l’université pour recevoir un code anonyme, valable 10 minutes ou une vérification.</p>
+        <form id="generate-form">
+          <label class="consent"><input id="consent" type="checkbox" required disabled>J’accepte de générer un code anonyme via l’authentification universitaire.</label>
+          <button id="generate" type="submit" disabled>Se connecter à Tongji et générer</button>
+        </form>
+        <div id="proof-panel" hidden>
+          <p>Votre code</p>
+          <code id="proof-code"></code>
+          <p id="proof-expiry" class="hint"></p>
+          <button id="copy-proof" type="button">Copier le code</button>
+        </div>
+      </section>
+      <section aria-labelledby="verify-title">
+        <h2 id="verify-title">Vérifier un code</h2>
+        <p>Saisissez le code pour vérifier l’authentification du compte Tongji.</p>
+        <form id="verify-form">
+          <label for="verify-code">Code de vérification</label>
+          <input id="verify-code" name="code" type="text" placeholder="TJ-…" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="25" required disabled>
+          <button id="verify" type="submit" disabled>Vérifier un code</button>
+        </form>
+      </section>
+    </div>
+    <p id="result" class="result" role="status" aria-live="polite"></p>
+    <footer>Saisissez le mot de passe uniquement sur le site universitaire. Le code atteste une autorisation de compte, sans prouver l’identité ou l’inscription. Le serveur conserve une empreinte. Validité de 10 minutes ou une vérification.</footer>
+    <noscript>Veuillez activer JavaScript pour utiliser la fonction de code de certificat.</noscript>
+  </main>
+  <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html data-edition="fz" lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="通過同濟統一身份認證生成匿名證明碼，或驗證收到的證明碼。">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://site.hachile.org/guide/embed-v1.js; style-src 'self'; img-src 'self'; connect-src 'self' https://tj-api.hachile.org; base-uri 'none'; form-action 'none'; frame-src https://site.hachile.org/guide/; object-src 'none'">
+  <title>同濟賬號證明</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/config.js" defer></script>
+  <script src="/app.js" defer></script>
+<!--languages:start--><link rel="alternate" hreflang="zh-Hans" href="https://tj.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://tj.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://tj.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://tj.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://tj.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://tj.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://tj.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://tj.hachile.org/it/"><script defer src="/languages/fz.js"></script><link rel="stylesheet" href="/languages/campus.css"><script defer src="/languages/campus.js"></script><!--languages:end--></head>
+<body><!--languages:start--><div class="campus-language-bar" translate="no"><a href="/fz/terms.html">使用條款與隱私說明</a><select id="campus-language" aria-label="語言"><option value="zh" lang="zh-Hans">简体中文</option><option value="fz" lang="zh-Hant" selected>繁體中文</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option></select></div><!--languages:end-->
+  <main>
+    <header>
+      <p class="eyebrow">tj.hachile.org</p>
+      <h1>同濟賬號證明</h1>
+      <p>生成證明碼，或驗證你收到的證明碼。</p>
+    </header>
+    <p id="auth-status" class="status" role="status">暫未開放 · 等待同濟開放平臺批准接入</p>
+    <div class="forms">
+      <section aria-labelledby="generate-title">
+        <h2 id="generate-title">生成證明碼</h2>
+        <p>在學校官網完成登錄後，獲得一個匿名證明碼。有效期 10 分鐘，驗證一次即失效。</p>
+        <form id="generate-form">
+          <label class="consent"><input id="consent" type="checkbox" required disabled>我同意通過學校認證生成匿名證明碼。</label>
+          <button id="generate" type="submit" disabled>登錄同濟並生成</button>
+        </form>
+        <div id="proof-panel" hidden>
+          <p>你的證明碼</p>
+          <code id="proof-code"></code>
+          <p id="proof-expiry" class="hint"></p>
+          <button id="copy-proof" type="button">複製證明碼</button>
+        </div>
+      </section>
+      <section aria-labelledby="verify-title">
+        <h2 id="verify-title">驗證證明碼</h2>
+        <p>輸入對方提供的證明碼，確認是否對應一次有效的同濟賬號認證。</p>
+        <form id="verify-form">
+          <label for="verify-code">證明碼</label>
+          <input id="verify-code" name="code" type="text" placeholder="TJ-…" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="25" required disabled>
+          <button id="verify" type="submit" disabled>驗證證明碼</button>
+        </form>
+      </section>
+    </div>
+    <p id="result" class="result" role="status" aria-live="polite"></p>
+    <footer>僅在校方網站輸入密碼。證明碼只反映一次賬號授權，不證明本人身份或在讀學籍。服務端保存證明碼摘要，證明碼有效期爲 10 分鐘，驗證一次即失效。</footer>
+    <noscript>請啓用 JavaScript 以使用證明碼功能。</noscript>
+  </main>
+  <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
+</body>
+</html>

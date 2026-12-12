@@ -1,0 +1,52 @@
+{
+ "strings": {
+  "你的证明码": "Your code",
+  "使用条款与隐私说明": "Terms and privacy",
+  "同济账号证明": "Tongji account verification",
+  "含机器翻译": "Includes machine translation",
+  "在学校官网完成登录后，获得一个匿名证明码。有效期 10 分钟，验证一次即失效。": "Sign in on the university website to get an anonymous code. It expires after 10 minutes or one check.",
+  "复制证明码": "Copy code",
+  "密码仅在学校官网输入。本站不保存姓名、学号或学校令牌，证明码以哈希保存。证明码可被转交，不保证出示者是账号本人，也不代表在读学籍。": "Enter passwords only on the university site. A code confirms one account authorization, not identity or enrollment. The server stores a digest. Codes expire in 10 minutes or after one check.",
+  "我同意通过学校认证生成匿名证明码。": "I agree to generate an anonymous code via university authentication.",
+  "暂未开放 · 等待同济开放平台批准接入": "Unavailable pending approval from Tongji",
+  "查看原文": "View original",
+  "生成证明码": "Generate a code",
+  "生成证明码，或验证你收到的证明码。": "Create a verification code or check one you received.",
+  "登录同济并生成": "Sign in to Tongji and generate",
+  "联系维护者": "Contact the maintainer",
+  "证明码": "Verification code",
+  "语言": "Language",
+  "请启用 JavaScript 以使用证明码功能。": "Please enable JavaScript to use the certificate code function.",
+  "输入对方提供的证明码，确认是否对应一次有效的同济账号认证。": "Enter the code to check that a Tongji account was authenticated.",
+  "返回本站": "Back to site",
+  "通过同济统一身份认证生成匿名证明码，或验证收到的证明码。": "The identity code is created by the Toongji unified identification, or the number received is verified.",
+  "验证证明码": "Verify a code"
+ },
+ "dynamic": {
+  "你取消了学校授权，可以稍后重试。": "You can try again later.",
+  "已复制证明码。": "Copyed the certificate code.",
+  "已核验：此证明码对应一次同济账号认证（": "Verifyed: This certificate code corresponds to a Toongji account authentication (in the case of a computer)",
+  "无法自动复制，请选中证明码手动复制。": "Could not close temporary folder: %s",
+  "有效至": "Effective until",
+  "未收到有效的认证结果，请重新开始。": "No valid authentication results have been received, please restart.",
+  "核验服务暂时不可用。若请求已抵达服务端，该码可能已被消耗。": "The verification services are temporarily unavailable. If the request reaches the service end, the code may have been consumed.",
+  "核验过于频繁，请稍后重试。": "Checking is too frequent, so please try again later.",
+  "正在核验…": "Verifying",
+  "网络请求未完成；若服务端已核验，该码可能已经失效，请让对方重新生成。": "Network request not completed; if the service has verified, the code may be disabled and the other party should be regenerated.",
+  "认证会话已过期或不匹配，请重新开始。": "Could not close temporary folder: %s",
+  "认证服务暂时不可用 · 请稍后再试": "The authentication service is not available for the time being. Please try again later.",
+  "认证服务暂时不可用。": "Certification services are temporarily unavailable.",
+  "认证未完成，请重试或联系站点维护者。": "Could not close temporary folder: %s",
+  "证明码不存在、已过期或已被核验。": "The certificate code is non-existent, expired or verified.",
+  "证明码已过期，请重新认证。": "The certificate code is expired. Please recertify.",
+  "账号认证尚未开放。": "The account number certification is not yet open.",
+  "配置的接口地址不正确。": "The configured interface address is incorrect.",
+  "）。该码现已失效。": "I'm not sure. The code is now out of effect.",
+  "，或首次核验后失效。": "or expire after the first verification."
+ },
+ "notice": [
+  "This independent site does not represent Tongji University. Do not impersonate, harass or violate others’ rights.",
+  "Enter passwords only on the university site. A code confirms one account authorization, not identity or enrollment. The server stores a digest. Codes expire in 10 minutes or after one check.",
+  "Hosts may process IP addresses, request times and paths. External services have their own policies. To correct, withdraw, access or delete material, privately send the URL and your request without passwords or keys. Your statutory rights remain intact."
+ ]
+}
